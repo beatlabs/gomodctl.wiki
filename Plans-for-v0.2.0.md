@@ -9,4 +9,3 @@ Plans for the next version of `gomodctl`:
 
 If #21 solved before all the above items we can release the next bugfix version for v0.1.
 
-FYI @ormanli @tomchavakis
